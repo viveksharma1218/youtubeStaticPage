@@ -1,0 +1,38 @@
+.sidebar
+{
+position:fixed;
+left:0;
+bottom:0;
+top:55px;
+width:70px;
+background-color:rgb(241, 241, 241);
+}
+.sidebar-icon-box
+{
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background-color:rgb(241, 241, 241);
+margin-bottom:10px;
+height:100px;
+align-items:center;
+padding-top:3px;
+
+}
+.sidebar-icon-box:hover
+{
+background-color:rgb(211, 211, 211);
+}
+.sidebar-icon
+{
+margin-bottom:4px;
+height:25px;
+
+}
+.sidebar-text
+{
+font-size:10px; 
+font-family:roboto,arial;
+
+}

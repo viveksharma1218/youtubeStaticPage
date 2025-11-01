@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title> grid practice</title>
+
+  </head>
+  <body>
+    <P style="font-size:30px;"> In grid we have decided how many columns we want. if there
+        are more div they will go to next row.
+    </P>
+    <div class="video-grid">
+      <div style="display:grid; grid-template-columns: 100px 100px; ">
+         <div style="background-color: rgb(227, 188, 188);"> div1</div>
+         <div style="background-color: rgb(152, 195, 152);">  div2 <p> text</p></div>
+    </div>
+
+    <div style=" margin-top: 30px; display:grid; grid-template-columns: 150px 100px 200px; ">
+         <div style="background-color: rgb(161, 128, 128);"> 150px <p> text</p></div>
+         <div style="background-color: green;">  200px</div>
+         <div style="background-color: red;"> 100px <p> text</p></div>
+    </div>
+
+     <div style=" margin-top: 30px; display:grid; grid-template-columns: 100px 1fr 1fr; ">
+         <div style="background-color: rgb(157, 131, 131);"> 100px <p> text</p></div>
+         <div style="background-color: green;">  1fr</div>
+         <div style="background-color: red;"> <p> 1fr</p></div>
+    </div>
+    
+     <div style=" margin-top: 30px; display:grid; grid-template-columns: 100px 1fr 2fr; ">
+         <div style="background-color: rgb(157, 131, 131);"> 100px <p> text</p></div>
+         <div style="background-color: green;">  1fr</div>
+         <div style="background-color: red;"> <p> 2fr</p></div>
+    </div>
+
+    <div style=" margin-top: 30px; display:grid; grid-template-columns: 1fr 1fr 1fr;
+                 column-gap: 20px; row-gap: 20px; ">
+         <div style="background-color: rgb(157, 131, 131); height:200px;">  <p> 1fr</p></div>
+         <div style="background-color: rgb(99, 162, 99);height:200px;">  1fr</div>
+         <div style="background-color: rgb(139, 95, 130);height:200px;"> <p> 1fr</p></div>
+         <div style="background-color: rgb(99, 162, 99);height:200px;">  1fr</div>
+         <div style="background-color: rgb(139, 95, 130);height:200px;"> <p> 1fr</p></div>
+        <div style="background-color: rgb(157, 131, 131); height:200px;">  <p> 1fr</p></div>
+        </div>
+
+    </div>
+    
+  </body>
+</html>

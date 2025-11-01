@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>position practice</title>
+    <style>
+      body
+      {
+      height:3000px;
+      padding-top:50px;
+      padding-left:150px;
+      }
+      p
+      {
+      font-size:20px;
+      }
+      .header
+      {
+      padding-left:300px;
+      padding-top:5px;
+      background-color:black; 
+      color:white;
+      position:fixed; 
+      top:0px; 
+      left:0px; 
+      right:30px; 
+      height:50px;
+      z-index:1;    
+      }
+      .sidebar
+      {
+      color:white;
+      position:fixed;
+      top:70px;
+      left:0px;
+      width:100px;
+      bottom:0px;
+      background-color:lightsalmon;
+      }
+      
+      .absolute-box
+      {
+      position:absolute;
+      background-color:red;
+      color:white;
+      left:600px;
+      top:200px;
+      right:200px;
+      z-index:0;
+      }
+      .absolute-box-2
+      {
+      position:absolute;
+      background-color:green;
+      color:white;
+      left:600px;
+      top:220px;
+      right:200px;
+      z-index:2; 
+      }
+    .video-preview
+    {
+    height:170px;
+    width:300px;
+    background-color:lightskyblue;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+    }
+    .thumbnail
+    {
+    width:300px;
+    }
+    .video-time
+    {
+    font-size:12px;
+    color:white;
+    font-weight:bold;
+    background-color:black;
+    position: absolute;
+    bottom:0;
+    right:0;  
+    }
+    </style>
+
+  </head>
+  <body >
+    <p> <strong>Position- fixed.</strong>
+        1.after making position fixed the box does not take space on the page.
+        2. It does not scroll with the page.
+        3. With top,bottom, left, right- we decide distance from the borders.
+        <strong>Position- absolute</strong>  this is on the webpage so it will scroll witht the page.
+        <strong>z index</strong> higher z index will be on top. without z index lower element will be on top.
+        <strong>position relative</strong> when we use position absolute inside a box we use position relative like video time in thumbnail.we use position absolute in the position fixed to put above the box like the video time in sidebar.
+    </p>
+    <div class="header" >
+      header z index=1
+    </div>
+    <div  class="sidebar" >
+    sidebar
+    <div class="video-time"> time-16:20</div>
+    </div>
+    <div class="absolute-box">
+      absolute box z index= 0  (scroll me)
+    </div>
+    <div class="absolute-box-2">
+      absolute box z index= 2
+    </div>
+    <div class="video-preview" >
+      <img class="thumbnail" src="thumbnail-1.webp">
+      
+      <div class="video-time">video-time 13:45</div>
+      
+    </div>
+  
+    
+  </body>
+</html>
